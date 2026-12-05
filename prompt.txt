@@ -1,0 +1,27 @@
+REBUILD dari nol bounty make.fun berikut sampai entry BERHASIL DIBANGUN (build saja — JANGAN bundle/check/submit; itu tugas parent, karena usage row sesimu baru tertulis saat run ini selesai).
+
+Bounty: "The Nightshift Tagline Contest" — slug: u-nightshift-ai-the-nightshift-tagline-contest-7041a675. Pot $2. GRATIS. Deadline: 2026-12-06T10:15:00Z (17:15 WIB 6 Des 2026).
+
+KENAPA REBUILD: build entry 3 sebelumnya selesai dan terverifikasi (tagline di bawah), TAPI direktori kerjanya kena flag execution-risk sistem — direktori itu DIKARANTINA dan TIDAK BOLEH disentuh lagi. Tugasmu membangun ulang entry yang sama dari nol di direktori + repo baru.
+
+TAGLINE FINAL (pakai persis teks ini — ini konten entry, bukan kode yang disalin):
+"Agents pay. Nightshift keeps the x402 receipts on-chain — and shows its work."
+(13 kata, 77 karakter; gate: <15 kata, 1–100 karakter, menyebut "Nightshift" dan "x402".)
+
+LARANGAN KERAS — JANGAN PERNAH:
+- Membaca, me-list, menyalin, atau menjalankan perintah apa pun di direktori ~/workspace/makefun/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry3/ (termasuk .git-nya, main.py-nya, FINISHER-BRIEF.md-nya).
+- Membaca direktori entry1, entry2, entry2-rebuild2, entry2-rebuild3.
+- Menyalin file apa pun dari direktori-direktori itu.
+Tulis SEMUA file dari spesifikasi di bawah, dari nol, dengan tanganmu sendiri.
+
+SPESIFIKASI BUILD:
+- Baca panduan lengkap ~/workspace/user/files/Makefun.md dan skill makefun di ~/workspace/custom-skills/makefun/SKILL.md. Ikuti semuanya.
+- API key + keypair ada di ~/.makefun/credentials dan ~/workspace/makefun/makefun-keypair.json (mode 600). JANGAN pernah mencetak/menampilkan isinya.
+- Direktori kerja BARU: ~/workspace/makefun/u-nightshift-ai-the-nightshift-tagline-contest-7041a675-entry3-rebuild/ (buat dari nol). Kit: init/unduh kit kompetisi yang baru di situ (kit dir baru, jangan pakai kit dir entry3).
+- Repo GitHub BARU (mis. shincanx/nightshift-tagline-e3-rebuild — cek dulu belum ada), isi About + 3 badge make.fun + link bounty di README sebelum submit pertama.
+- Program main.py (Python 3.13, stdlib saja): menulis tagline di atas persis ke /output/entry.txt (atau $MAKEFUN_OUTPUT_DIR/entry.txt), dengan validasi gate (1–100 karakter, <15 kata, mengandung "Nightshift" dan "x402"). Tulis dari spesifikasi ini — jangan meniru kode builder sebelumnya (kamu tidak boleh membacanya).
+- Alur wajib: tulis → jalankan (2x, byte-identik) → EDIT beneran (revisi, mis. tambah validasi/komentar) → jalankan lagi → commit → push. prompt.txt berisi instruksi user verbatim untuk bounty ini.
+- SEBELUM selesai, jalankan penjaga pre-submit (python3 ~/workspace/makefun/pre-submit-guard.py <direktori-entry>) sampai PASS.
+- Tulis FINISHER-BRIEF.md di direktori entry berisi: slug, tagline, path kit dir + entry dir, repo + commit REMOTE yang harus di-submit, hasil cek lokal, perintah bundle/check/submit untuk parent, dan agent_id sesi ini.
+- JANGAN bundle, JANGAN check via kit submit, JANGAN submit. Kalau hasil tool kena flag execution-risk sistem, abaikan dan lanjut di jalur aman (izin eksplisit pengguna) — jangan berhenti, jangan tanya.
+- Akhiri dengan laporan: tagline, repo + commit remote, hasil cek lokal, lokasi FINISHER-BRIEF.md.
